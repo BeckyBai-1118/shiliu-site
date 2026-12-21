@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十六 · 轻断食计时</title>
+<style>
+  :root {
+    --bg: #F4F1E8; --surface: #FBF9F3; --text: #1E302B;
+    --secondary: #71766D; --primary: #214B3E; --border: #D6D3C7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    line-height: 1.75; -webkit-font-smoothing: antialiased;
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  }
+  .wrap { max-width: 460px; padding: 48px 28px; text-align: center; }
+  .logo {
+    width: 88px; height: 88px; border-radius: 50%;
+    border: 1.5px solid var(--primary);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, "Songti SC", serif; font-size: 27px;
+    color: var(--primary); margin: 0 auto 26px;
+  }
+  h1 {
+    font-family: Georgia, "Songti SC", serif;
+    font-size: 30px; font-weight: 600; margin: 0 0 8px; color: var(--primary);
+  }
+  .tagline { color: var(--secondary); font-size: 14px; margin: 0 0 34px; }
+  .desc { font-size: 15px; color: var(--text); margin: 0 0 36px; }
+  .links { display: flex; flex-direction: column; gap: 12px; }
+  a.btn {
+    display: block; text-decoration: none;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 14px; padding: 14px 18px;
+    color: var(--primary); font-size: 15px; font-weight: 500;
+    transition: opacity .15s;
+  }
+  a.btn:hover { opacity: .75; }
+  footer { margin-top: 40px; color: var(--secondary); font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo">十六</div>
+  <h1>十六</h1>
+  <p class="tagline">16:8 轻断食 · 给每一餐留一点余地</p>
+  <p class="desc">一个安静的轻断食计时器。不计算卡路里，不收集数据，所有记录只保存在你的手机里。</p>
+
+  <div class="links">
+    <a class="btn" href="./privacy.html">隐私政策</a>
+    <a class="btn" href="./support.html">使用帮助与反馈</a>
+  </div>
+
+  <footer>十六 · 由个人开发者独立制作并维护</footer>
+</div>
+</body>
+</html>

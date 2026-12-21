@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十六 · 使用帮助与支持</title>
+<style>
+  :root {
+    --bg: #F4F1E8;
+    --surface: #FBF9F3;
+    --text: #1E302B;
+    --secondary: #71766D;
+    --primary: #214B3E;
+    --border: #D6D3C7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 56px 24px 80px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 28px; }
+  .logo {
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 1px solid var(--primary);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, "Songti SC", serif;
+    font-size: 15px; color: var(--primary);
+  }
+  h1 {
+    font-family: Georgia, "Songti SC", serif;
+    font-size: 30px; font-weight: 600; margin: 0 0 6px; color: var(--primary);
+  }
+  .sub { color: var(--secondary); font-size: 14px; margin: 0 0 36px; }
+  h2 {
+    font-size: 17px; margin: 0 0 8px;
+  }
+  p { margin: 0 0 10px; font-size: 15px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { font-size: 15px; margin-bottom: 6px; }
+  .faq {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 14px;
+  }
+  .faq p:last-child { margin-bottom: 0; }
+  .contact {
+    margin-top: 40px;
+    padding: 22px;
+    border-radius: 16px;
+    background: #EFEBE0;
+  }
+  .contact h2 { font-size: 16px; margin-bottom: 10px; }
+  a { color: var(--primary); }
+  footer {
+    margin-top: 48px; padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--secondary); font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <div class="logo">十六</div>
+    <div>
+      <div style="font-family:Georgia,'Songti SC',serif;font-size:17px;color:var(--primary)">十六</div>
+      <div style="font-size:12px;color:var(--secondary)">轻断食 · 给身体留白</div>
+    </div>
+  </div>
+
+  <h1>使用帮助</h1>
+  <p class="sub">常见问题与联系方式</p>
+
+  <div class="faq">
+    <h2>怎么开始一次计时？</h2>
+    <p>吃完这一餐后，在首页点「刚吃完，重新计时」。十六会从这一刻开始，帮你记满 16 小时。</p>
+  </div>
+
+  <div class="faq">
+    <h2>忘记当时点了，可以补记吗？</h2>
+    <p>可以。点首页的「补记用餐时间」，选择真实的用餐时间即可。已经记错的记录，也能在「记录」页点开修改，或左滑删除。</p>
+  </div>
+
+  <div class="faq">
+    <h2>到点提醒没有响？</h2>
+    <ul>
+      <li>确认首页右上角显示为「已开启」</li>
+      <li>在 iOS「设置 → 通知 → 十六」中打开允许通知和声音</li>
+      <li>如果开启了专注模式，请把十六加入允许通知的 App</li>
+    </ul>
+  </div>
+
+  <div class="faq">
+    <h2>桌面小组件怎么添加？</h2>
+    <p>长按桌面空白处 → 左上角「+」→ 找到「十六」→ 选择尺寸后添加。小组件上的「刚吃完」按钮可以直接记录，不用打开 App。</p>
+  </div>
+
+  <div class="faq">
+    <h2>换手机了，记录会跟着走吗？</h2>
+    <p>不会自动同步，因为十六不使用 iCloud，也不上传任何数据。请在旧手机上进入「关于十六 → 数据备份 → 导出记录」，把备份文件保存到「文件」或发给自己，再在新手机上点「导入记录」。</p>
+  </div>
+
+  <div class="faq">
+    <h2>我的数据会被别人看到吗？</h2>
+    <p>不会。所有记录只保存在你的手机本地，开发者也无法访问。详见<a href="./privacy.html">隐私政策</a>。</p>
+  </div>
+
+  <div class="contact">
+    <h2>还是有问题？</h2>
+    <p>欢迎邮件反馈，我会逐条看：<a href="mailto:bxy0619@msn.cn">bxy0619@msn.cn</a></p>
+    <p>小红书 / 快手：@福佳白术</p>
+  </div>
+
+  <footer>十六 · 由个人开发者独立制作并维护</footer>
+</div>
+</body>
+</html>
